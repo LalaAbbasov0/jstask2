@@ -1,0 +1,52 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            body{
+                background:#e3d9d9;
+                display: flex;
+                gap: 25px;
+                flex-direction: column;
+                align-items: center;
+            }
+            input { border-radius: 5px;
+                    padding: 5px;
+                    width: 300px;}
+            button {width: 200px; 
+                    padding: 5px;
+                    border-radius: 5px;
+                    text-align: center; 
+                 }
+        </style>
+    </head>
+    <body>
+        <input type="text" id="a" />
+        <input type="text" id="b" />
+        <input type="number" id="c" placeholder="Maaş daxil edin" />
+        <button onclick="show()">Məlumatı yaz</button>
+        <div>
+            <h2>Son əlavə olunan işçi:</h2>
+            <p id="ad"><b>Adı :</b></p>
+            <p id="job"><b>Vəzifəsi:</b></p>
+            <p id="money"><b>Maaşı:</b></p>
+        </div>
+        <script>
+            let a=document.getElementById('a')
+            let b=document.getElementById('b')
+            let c=document.getElementById('c')
+            let ad=document.getElementById('ad')
+            let job=document.getElementById('job')
+            let money=document.getElementById('money')
+            ad.innerHTML='<b>Ad:</b>' 
+            job.innerHTML='<b>Vəzifə:</b>'
+            money.innerHTML='<b>Maaş:</b>' 
+            function show(){
+                ad.innerHTML='<b>Ad:</b>' + a.value
+                job.innerHTML='<b>Vəzifə:</b>' + b.value
+                money.innerHTML='<b>Maaş:</b>' + c.value + 'AZN'
+            }
+        </script>
+    </body>
+</html>
